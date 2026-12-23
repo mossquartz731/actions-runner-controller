@@ -1,0 +1,7 @@
+{
+  "version": "0.15.1",
+  "revision": "c6d4f65",
+  "controllerImageDigest": "sha256:0473bdd0f613fd4cd4e60d3ab5c01fc4fe52815339776bd8311a07cd9c06c50f",
+  "controllerChartHash": "sha256-UG+Pn/MEnTWegLHWxjEYbOhWZJT/2bDKRDBOG0L0goE=",
+  "runnerChartHash": "sha256-Izs8U6fF6+kfJMqHc29LdsrxriB5SCodA22oKMviR7E="
+}
